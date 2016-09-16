@@ -13,10 +13,10 @@ https://www.youtube.com/watch?v=HQasyzi5hHQ
 ## H-1B1
 The H-1B1 program allows employers to temporarily employ foreign workers from Chile and Singapore in the U.S. on a nonimmigrant basis in specialty occupations. Current laws limit the annual number of qualifying foreign workers who may be issued an H-1B1 visa to 6,800 with 1,400 from Chile and 5,400 from Singapore. For information regarding the H-1B1 cap, H-1B1 cap qualifications and H-1B1 petitions, see the USCIS website or Consular sections of the Department of State website for Chile and or Singapore.
 
-## LCA - Labor Condition Application
+## [LCA - Labor Condition Application](https://en.wikipedia.org/wiki/Labor_Condition_Application)
 
 1. Wages (the prevailing wage requirement)
-  1. The employer must attest, and may need to furnish documentation upon rest, to show that the non-immigrant workers on behalf of whom the application is being made will be paid at or above both these numbers:[6]
+  1. The employer must attest, and may need to furnish documentation upon rest, to show that the non-immigrant workers on behalf of whom the application is being made will be paid at or above both these numbers:
 
     1. The actual wage: This is the wage paid to other employees in the company who do the same work.
     2. The prevailing wage: This is the wage for that occupation in the geographical area.
