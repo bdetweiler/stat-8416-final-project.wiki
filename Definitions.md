@@ -16,10 +16,10 @@ The H-1B1 program allows employers to temporarily employ foreign workers from Ch
 ## LCA - Labor Condition Application
 
 1. Wages (the prevailing wage requirement)
-  1. The employer must attest, and may need to furnish documentation upon rest, to show that the non-immigrant workers on behalf of whom the application is being made will be paid at or above both these numbers:[6]
+ 1. The employer must attest, and may need to furnish documentation upon rest, to show that the non-immigrant workers on behalf of whom the application is being made will be paid at or above both these numbers:[6]
 
-   1. The actual wage: This is the wage paid to other employees in the company who do the same work.
-   2. The prevailing wage: This is the wage for that occupation in the geographical area.
+  1. The actual wage: This is the wage paid to other employees in the company who do the same work.
+  2. The prevailing wage: This is the wage for that occupation in the geographical area.
 The employer must make similar attestation regarding non-wage benefits offered.
 
 2. Working conditions
